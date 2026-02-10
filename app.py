@@ -18,7 +18,7 @@ def get_base64_of_bin_file(bin_file):
         return None
 
 # --- CSS REVISI ---
-path_foto = os.path.join("assets", "Foto Sepeda Listrik.webp") 
+path_foto = os.path.join("Foto Sepeda Listrik.webp") 
 bin_str = get_base64_of_bin_file(path_foto)
 
 bg_style = f"""
@@ -208,5 +208,6 @@ else:
                     <p style='font-size:11px; color:#999;'>Terjual: {int(item['Sold_Clean'])}</p>
                 </div>
             """, unsafe_allow_html=True)
+
 
     st.markdown("<br><hr><center style='color:white; opacity:0.5;'>E-Bike Intelligence Hub © 2026</center>", unsafe_allow_html=True)
